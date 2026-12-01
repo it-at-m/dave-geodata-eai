@@ -1,4 +1,4 @@
-package de.muenchen.dave.geodataeai.api.controller.test;
+package de.muenchen.dave.geodataeai.api.controller.serviceprovider;
 
 import java.util.List;
 

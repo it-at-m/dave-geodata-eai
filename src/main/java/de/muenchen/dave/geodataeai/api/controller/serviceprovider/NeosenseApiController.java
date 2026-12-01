@@ -1,7 +1,5 @@
-package de.muenchen.dave.geodataeai.api.controller;
+package de.muenchen.dave.geodataeai.api.controller.serviceprovider;
 
-import de.muenchen.dave.geodataeai.api.controller.test.CountingUnit;
-import de.muenchen.dave.geodataeai.api.controller.test.TrafficMeasurementSite;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.NotNull;
 import java.time.LocalDateTime;
