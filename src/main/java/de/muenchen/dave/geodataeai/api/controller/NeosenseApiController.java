@@ -25,7 +25,7 @@ public class NeosenseApiController {
         return ResponseEntity.ok(measurementSite);
     }
 
-    @GetMapping("the-url-for-interval-data-from-counting-units")
+    @GetMapping("the  -url-for-interval-data-from-counting-units")
     public ResponseEntity<List<CountingUnit>> getIntervalDataForCountingUnitIds(
             @RequestParam(value = "counting-unit-ids", required = true) @NotEmpty final List<@NotEmpty String> countingUnitIds,
             @RequestParam(value = "from", required = true) @NotNull final LocalDateTime from,

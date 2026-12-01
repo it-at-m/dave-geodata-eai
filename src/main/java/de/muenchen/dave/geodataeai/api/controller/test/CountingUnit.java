@@ -15,6 +15,6 @@ public class CountingUnit {
 
     @NotNull
     @Valid
-    private List<@NotNull Direction> directions;
+    private List<@NotNull TrafficMovement> trafficMovements;
 
 }
