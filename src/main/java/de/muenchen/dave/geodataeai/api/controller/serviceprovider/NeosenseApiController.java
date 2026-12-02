@@ -3,7 +3,6 @@ package de.muenchen.dave.geodataeai.api.controller.serviceprovider;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.NotNull;
 import java.time.LocalDateTime;
-import java.util.List;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -21,15 +20,6 @@ public class NeosenseApiController {
             @RequestParam(value = "to", required = true) @NotNull final LocalDateTime to) {
         final var measurementSite = new TrafficMeasurementSite();
         return ResponseEntity.ok(measurementSite);
-    }
-
-    @GetMapping("the  -url-for-interval-data-from-counting-units")
-    public ResponseEntity<List<CountingUnit>> getIntervalDataForCountingUnitIds(
-            @RequestParam(value = "counting-unit-ids", required = true) @NotEmpty final List<@NotEmpty String> countingUnitIds,
-            @RequestParam(value = "from", required = true) @NotNull final LocalDateTime from,
-            @RequestParam(value = "to", required = true) @NotNull final LocalDateTime to) {
-        final var countingUnit = new CountingUnit();
-        return ResponseEntity.ok(List.of(countingUnit));
     }
 
 }
