@@ -1,4 +1,4 @@
-package de.muenchen.dave.geodataeai.api.controller.serviceprovider;
+package de.muenchen.dave.geodataeai.api.controller.serviceprovider.response;
 
 import java.time.LocalDateTime;
 

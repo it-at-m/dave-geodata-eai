@@ -1,4 +1,4 @@
-package de.muenchen.dave.geodataeai.api.controller.serviceprovider;
+package de.muenchen.dave.geodataeai.api.controller.serviceprovider.response;
 
 import java.util.List;
 
@@ -8,13 +8,13 @@ import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 
 @Data
-public class TrafficMeasurementSite {
+public class CountingUnit {
 
     @NotEmpty
     private String id;
 
-    @NotEmpty
+    @NotNull
     @Valid
-    private List<@NotNull CountingUnit> countingUnits;
+    private List<@NotNull TrafficMovement> trafficMovements;
 
 }

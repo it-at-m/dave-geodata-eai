@@ -1,11 +1,11 @@
-package de.muenchen.dave.geodataeai.api.controller.serviceprovider;
+package de.muenchen.dave.geodataeai.api.controller.eai.trigger.request;
 
-import java.util.List;
 
-import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;
+
+import java.util.UUID;
 
 @Data
 public class TrafficMovement {
@@ -14,7 +14,6 @@ public class TrafficMovement {
     private String id;
 
     @NotNull
-    @Valid
-    private List<@NotNull Interval> intervals;
+    private UUID idBewegungsbeziehung;
 
 }
