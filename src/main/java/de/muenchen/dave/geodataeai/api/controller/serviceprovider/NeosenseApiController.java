@@ -11,10 +11,10 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 @Validated
-@RestController
+//@RestController
 public class NeosenseApiController {
 
-    @GetMapping("the-url-for-interval-data-from-traffic-measurement-site")
+    //@GetMapping("the-url-for-interval-data-from-traffic-measurement-site")
     public ResponseEntity<TrafficMeasurementSite> getIntervalDataForTrafficMeasurementSite(
             @RequestParam(value = "traffic-measurement-site-id", required = true) @NotEmpty final String trafficMeasurementSiteId,
             @RequestParam(value = "from", required = true) @NotNull final LocalDateTime from,
